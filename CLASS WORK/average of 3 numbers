@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main()
+{
+	float a, b, c, d, f ,g;
+	
+	a=4;
+	b=6;
+	c=7;
+	g=3;
+	
+	d=a+b+c;
+	printf("\n%f + %f + %f = %f",a,b,c,d);
+	f=d/g;
+	printf("\nAverage=%f",f);
+	return 0;
+}
